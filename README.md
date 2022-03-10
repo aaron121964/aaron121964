@@ -1,7 +1,7 @@
 ### Hi, I'm Aaron
 
-**Machine Learning Solutions Engineer**
+**AI Solutions Engineer**
 
-Building AI and machine learning solutions for automated test and measurement, predictive analytics, and industrial monitoring.
+Building enterprise AI solutions for infrastructure management, predictive analytics, and automated IT operations.
 
-**Skills:** Python, TensorFlow, Scikit-learn, SQL, Flask, Docker, Apache Spark
+**Skills:** Python, TensorFlow, PyTorch, Scikit-learn, FastAPI, Flask, Docker, Kubernetes, Apache Spark, Kafka
