@@ -1,7 +1,11 @@
 ### Hi, I'm Aaron
 
-**AI Solutions Engineer**
+**Senior AI Solutions Engineer** at HubSpot
 
-Building enterprise AI solutions for infrastructure management, predictive analytics, and automated IT operations.
+Designing AI-driven SaaS solutions for CRM automation, customer engagement, and marketing intelligence.
 
-**Skills:** Python, TensorFlow, PyTorch, Scikit-learn, FastAPI, Flask, Docker, Kubernetes, Apache Spark, Kafka
+**What I work with:**
+- **AI/ML:** TensorFlow, PyTorch, Scikit-learn, Deep Learning, Predictive Modeling
+- **Backend:** Python, FastAPI, Flask, RESTful APIs
+- **Data:** Apache Spark, PySpark, Kafka, SQL
+- **Cloud:** AWS, Docker, Kubernetes
