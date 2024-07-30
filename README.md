@@ -15,3 +15,11 @@ Building AI-driven SaaS solutions, conversational AI, and scalable ML infrastruc
 - **Cloud & DevOps:** AWS, Azure, GCP, Docker, Kubernetes, Terraform, CI/CD
 - **Data Storage:** PostgreSQL, MongoDB, Redis, Snowflake, BigQuery, Vector Databases
 - **Languages:** Python, JavaScript, TypeScript, SQL, Java, Bash
+
+---
+
+**Experience:**
+
+- **HubSpot** — Senior AI Solutions Engineer *(2022 - Present)*
+- **Dell Technologies** — AI Solutions Engineer *(2019 - 2022)*
+- **National Instruments** — ML Solutions Engineer *(2016 - 2019)*
