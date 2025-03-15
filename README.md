@@ -23,3 +23,7 @@ Building AI-driven SaaS solutions, conversational AI, and scalable ML infrastruc
 - **HubSpot** — Senior AI Solutions Engineer *(2022 - Present)*
 - **Dell Technologies** — AI Solutions Engineer *(2019 - 2022)*
 - **National Instruments** — ML Solutions Engineer *(2016 - 2019)*
+
+**Education:**
+
+- B.S. Computer Science — Texas A&M University-Corpus Christi
