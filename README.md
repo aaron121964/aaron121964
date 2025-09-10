@@ -1,15 +1,15 @@
 ### Hi, I'm Aaron
 
-**Senior AI Solutions Engineer** at HubSpot
+**Senior AI Engineer** with 10+ years of experience building production machine learning systems, LLM/RAG architecture, and cloud-based AI products.
 
-Building AI-driven SaaS solutions, conversational AI, and scalable ML infrastructure.
+Currently focused on AI-driven SaaS solutions, conversational AI, and scalable ML infrastructure.
 
 ---
 
 **What I work with:**
 
 - **AI/ML:** TensorFlow, PyTorch, Scikit-learn, Deep Learning, Predictive Modeling, Anomaly Detection
-- **Generative AI:** LLMs, RAG Architecture, Prompt Engineering, LangChain, OpenAI APIs, Vector Embeddings, Semantic Search
+- **Generative AI:** LLMs, RAG Architecture, Prompt Engineering, LangChain, OpenAI APIs, Vector Embeddings, Semantic Search, Agentic AI
 - **Data Engineering:** Apache Spark, PySpark, Kafka, Spark Streaming, Airflow, ETL/ELT Pipelines
 - **Backend & APIs:** Python, FastAPI, Flask, RESTful APIs, Microservices
 - **Cloud & DevOps:** AWS, Azure, GCP, Docker, Kubernetes, Terraform, CI/CD
