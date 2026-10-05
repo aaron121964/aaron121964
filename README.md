@@ -9,7 +9,7 @@ Currently focused on AI-driven SaaS solutions, conversational AI, and scalable M
 **What I work with:**
 
 - **AI/ML:** TensorFlow, PyTorch, Scikit-learn, Deep Learning, Predictive Modeling, Anomaly Detection
-- **Generative AI:** LLMs, RAG Architecture, Prompt Engineering, LangChain, OpenAI APIs, Vector Embeddings, Semantic Search, Agentic AI
+- **Generative AI:** LLMs, RAG Architecture, Prompt Engineering, LangChain, OpenAI APIs, Vector Embeddings, Semantic Search
 - **Data Engineering:** Apache Spark, PySpark, Kafka, Spark Streaming, Airflow, ETL/ELT Pipelines
 - **Backend & APIs:** Python, FastAPI, Flask, RESTful APIs, Microservices
 - **Cloud & DevOps:** AWS, Azure, GCP, Docker, Kubernetes, Terraform, CI/CD
@@ -20,7 +20,7 @@ Currently focused on AI-driven SaaS solutions, conversational AI, and scalable M
 
 **Experience:**
 
-- **HubSpot** — Senior AI Solutions Engineer *(2022 - Present)*
+- **HubSpot** — Senior AI Solutions Engineer *(2022 - 2026)*
 - **Dell Technologies** — AI Solutions Engineer *(2019 - 2022)*
 - **National Instruments** — ML Solutions Engineer *(2016 - 2019)*
 
